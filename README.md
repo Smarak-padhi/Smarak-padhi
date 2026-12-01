@@ -7,7 +7,7 @@
 
 # Smarak Padhi
 
-**CS student · Developer · Curious builder**
+**IT student · Developer · Curious builder**
 
 I like turning ideas into things people can actually use — from data-driven projects to small products with thoughtful interfaces.
 
@@ -36,7 +36,7 @@ I like turning ideas into things people can actually use — from data-driven pr
 ### Tools I work with
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python, numpy, pandas, mysql, git,github,html,css,js,flask" alt="Technologies" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,html,css,js,flask" alt="Technologies" />
 </p>
 
 ### What I'm focused on
