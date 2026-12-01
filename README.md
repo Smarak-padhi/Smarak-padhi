@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <img src="./assets/hero-binary-swordsman.gif?v=2" alt="Smarak Padhi — Binary Swordsman V2 animated monochrome Three-Sword Style sequence" width="100%" />
+  <img src="./assets/hero-binary-swordsman-v3.gif?v=3" alt="Smarak Padhi — Binary Swordsman V3 with Emerald Aura Awakening" width="100%" />
 </div>
 
 <p align="center">
