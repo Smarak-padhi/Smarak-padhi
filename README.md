@@ -59,7 +59,7 @@ These are the projects that best represent the range of things I build. Team con
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Smarak-padhi/MORROW">MORROW</a></h3>
       <p><strong>An interactive storybook about wonderfully imperfect things.</strong></p>
-      <p>An original illustrated world with branching chapters, playable inventions, persistent progress, character interactions, and procedural sound. Built as a mobile-first experience.</p>
+      <p>An original illustrated world with scroll-driven chapters, playable inventions, persistent progress, character interactions, and procedural sound. Built as a mobile-first experience.</p>
       <p><sub>React · TypeScript · Vite · Web Audio</sub></p>
     </td>
     <td width="50%" valign="top">
@@ -93,7 +93,7 @@ A few smaller projects and learning repositories document how I build my foundat
 ## GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Smarak-padhi&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Smarak-padhi&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Smarak-padhi&layout=compact&hide_border=true&theme=transparent" alt="Most-used languages" />
 </div>
 
