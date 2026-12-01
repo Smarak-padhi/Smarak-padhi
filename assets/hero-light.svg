@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="hero-light-title hero-light-desc">
+  <title id="hero-light-title">Smarak Padhi — Software Engineering, Data, Intelligent Systems</title>
+  <desc id="hero-light-desc">Light drafting-paper cartographic telemetry banner for Smarak Padhi featuring an animated geodesic astrolabe, triangulated signal nodes, and editorial typography.</desc>
+  <defs>
+    <linearGradient id="hl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F4EE"/>
+      <stop offset="0.65" stop-color="#F2EEE5"/>
+      <stop offset="1" stop-color="#ECE6DA"/>
+    </linearGradient>
+    <radialGradient id="hl-halo" cx="77%" cy="50%" r="42%">
+      <stop offset="0" stop-color="#D9381E" stop-opacity="0.10"/>
+      <stop offset="0.55" stop-color="#9A7225" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#F7F4EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hl-sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D9381E" stop-opacity="0"/>
+      <stop offset="1" stop-color="#D9381E" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="hl-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#141619" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="hl-clip">
+      <rect width="1200" height="400" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .hl-ring-cw { transform-origin: 930px 200px; animation: hl-spin 48s linear infinite; }
+    .hl-ring-ccw { transform-origin: 930px 200px; animation: hl-spin 68s linear infinite reverse; }
+    .hl-sweep-arm { transform-origin: 930px 200px; animation: hl-spin 14s linear infinite; }
+    .hl-node-1 { animation: hl-pulse 4.5s ease-in-out 0s infinite; }
+    .hl-node-2 { animation: hl-pulse 4.5s ease-in-out 1.5s infinite; }
+    .hl-node-3 { animation: hl-pulse 4.5s ease-in-out 3.0s infinite; }
+    .hl-dash { stroke-dasharray: 4 10; animation: hl-flow 22s linear infinite; }
+    @keyframes hl-spin { to { transform: rotate(360deg); } }
+    @keyframes hl-pulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    @keyframes hl-flow { to { stroke-dashoffset: -280; } }
+    @media (prefers-reduced-motion: reduce) {
+      .hl-ring-cw, .hl-ring-ccw, .hl-sweep-arm, .hl-node-1, .hl-node-2, .hl-node-3, .hl-dash {
+        animation: none !important;
+      }
+    }
+  ]]></style>
+
+  <g clip-path="url(#hl-clip)">
+    <rect width="1200" height="400" fill="url(#hl-bg)"/>
+    <rect width="1200" height="400" fill="url(#hl-grid)"/>
+    <rect width="1200" height="400" fill="url(#hl-halo)"/>
+    <rect x="0.5" y="0.5" width="1199" height="399" rx="18" fill="none" stroke="#D7D0C3" stroke-width="1"/>
+
+    <g stroke="#9D9689" stroke-width="1" fill="none">
+      <path d="M24 36V24H36"/>
+      <path d="M1164 24H1176V36"/>
+      <path d="M24 364V376H36"/>
+      <path d="M1164 376H1176V364"/>
+    </g>
+
+    <g>
+      <circle cx="930" cy="200" r="154" fill="none" stroke="#D0C9BB" stroke-width="1"/>
+      <circle cx="930" cy="200" r="120" fill="none" stroke="#BFB7A6" stroke-width="1" stroke-dasharray="2 6"/>
+      <circle cx="930" cy="200" r="84" fill="none" stroke="#9A7225" stroke-opacity="0.45" stroke-width="1.2"/>
+      <circle cx="930" cy="200" r="42" fill="none" stroke="#D9381E" stroke-opacity="0.4" stroke-width="1"/>
+      <path d="M740 200H1120M930 28V372" stroke="#DCD5C8" stroke-width="1"/>
+
+      <g class="hl-ring-cw">
+        <circle cx="930" cy="200" r="142" fill="none" stroke="#9A7225" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="18 14 4 14"/>
+        <circle cx="1072" cy="200" r="3.5" fill="#9A7225"/>
+        <circle cx="788" cy="200" r="2.5" fill="#6F747D"/>
+      </g>
+
+      <g class="hl-ring-ccw">
+        <ellipse cx="930" cy="200" rx="126" ry="52" transform="rotate(-24 930 200)" fill="none" stroke="#141619" stroke-opacity="0.25" stroke-width="1.2"/>
+        <circle cx="1044" cy="149" r="3" fill="#141619" opacity="0.75"/>
+      </g>
+
+      <polygon points="846,124 1034,158 912,306" fill="none" stroke="#D9381E" stroke-opacity="0.5" stroke-width="1.2" class="hl-dash"/>
+      <line x1="930" y1="200" x2="846" y2="124" stroke="#C8C1B4" stroke-width="1"/>
+      <line x1="930" y1="200" x2="1034" y2="158" stroke="#C8C1B4" stroke-width="1"/>
+      <line x1="930" y1="200" x2="912" y2="306" stroke="#C8C1B4" stroke-width="1"/>
+
+      <g class="hl-sweep-arm">
+        <path d="M930 200 L1084 200 A154 154 0 0 0 1052 108 Z" fill="url(#hl-sweep)" opacity="0.22"/>
+        <line x1="930" y1="200" x2="1084" y2="200" stroke="#D9381E" stroke-width="1.5" stroke-opacity="0.85"/>
+      </g>
+
+      <g class="hl-node-1">
+        <circle cx="846" cy="124" r="9" fill="#D9381E" fill-opacity="0.16"/>
+        <circle cx="846" cy="124" r="4" fill="#D9381E"/>
+      </g>
+      <g class="hl-node-2">
+        <circle cx="1034" cy="158" r="9" fill="#9A7225" fill-opacity="0.16"/>
+        <circle cx="1034" cy="158" r="4" fill="#9A7225"/>
+      </g>
+      <g class="hl-node-3">
+        <circle cx="912" cy="306" r="9" fill="#141619" fill-opacity="0.14"/>
+        <circle cx="912" cy="306" r="4" fill="#141619"/>
+      </g>
+      <circle cx="930" cy="200" r="3.5" fill="#D9381E"/>
+
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#5D626B" letter-spacing="1.4">
+        <text x="832" y="114" text-anchor="end">SYSTEMS</text>
+        <text x="1048" y="156">DATA</text>
+        <text x="926" y="320">INTELLIGENCE</text>
+      </g>
+    </g>
+
+    <g>
+      <text x="68" y="88" fill="#5D626B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2.4">20.2961° N · 85.8245° E — BHUBANESWAR, IN</text>
+      <text x="64" y="182" fill="#141619" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="72" font-weight="800" letter-spacing="-2.5">Smarak Padhi</text>
+      <text x="68" y="226" fill="#9A7225" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="20" font-weight="600" letter-spacing="0.4">Software Engineering · Data Science · Intelligent Systems</text>
+      <text x="68" y="276" fill="#464A52" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="16" font-weight="400">IT student building local-first desktop tools, analytical pipelines, and co-founding Algoryxz.</text>
+
+      <line x1="68" y1="322" x2="660" y2="322" stroke="#D7D0C3" stroke-width="1"/>
+      <circle cx="74" cy="348" r="4" fill="#D9381E"/>
+      <text x="88" y="352" fill="#141619" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">OPEN TO ENGINEERING &amp; DATA COLLABORATIONS</text>
+    </g>
+  </g>
+</svg>
