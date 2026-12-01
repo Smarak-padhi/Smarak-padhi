@@ -9,6 +9,10 @@
   <p>I build software across desktop, web, data, and AI — and I'm growing Algoryxz, a brand focused on designing and building websites.</p>
 </div>
 
+<div align="center">
+  <img src="./profile-ticker.svg" alt="Currently building, engineering, and exploring" width="100%" />
+</div>
+
 ---
 
 ## About
