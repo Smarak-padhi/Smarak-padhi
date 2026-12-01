@@ -3,8 +3,8 @@
   <desc id="al-desc">Studio banner for Algoryxz, co-founded by Smarak, Deeptiman, and Akriti in Bhubaneswar.</desc>
   <defs>
     <linearGradient id="al-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#13151A"/>
-      <stop offset="1" stop-color="#050607"/>
+      <stop offset="0" stop-color="#0E1522"/>
+      <stop offset="1" stop-color="#070B12"/>
     </linearGradient>
     <clipPath id="al-clip">
       <rect width="1200" height="220" rx="16"/>
@@ -20,26 +20,26 @@
 
   <g clip-path="url(#al-clip)">
     <rect width="1200" height="220" fill="url(#al-bg)"/>
-    <rect x="0.5" y="0.5" width="1199" height="219" rx="16" fill="none" stroke="#2D323E"/>
+    <rect x="0.5" y="0.5" width="1199" height="219" rx="16" fill="none" stroke="#243042"/>
 
     <!-- Left Studio Identity -->
-    <text x="48" y="48" fill="#38D98A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2">DIGITAL STUDIO · CO-FOUNDED BY SMARAK, DEEPTIMAN &amp; AKRITI</text>
-    <text x="46" y="96" fill="#F3F1EC" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="42" font-weight="800" letter-spacing="-1">ALGORYXZ</text>
-    <text x="48" y="132" fill="#C7CBD4" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="15.5">Website design, brand storefronts, celebration portals, and custom web applications.</text>
-    <text x="48" y="156" fill="#8A8F98" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14">Built in Bhubaneswar with engineering rigor, editorial taste, and founder directness.</text>
-    <text x="48" y="190" fill="#A4AAB3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">ALGORYXZ.COM · GITHUB.COM/ALGORYXZ</text>
+    <text x="48" y="48" fill="#E5C384" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="2">DIGITAL STUDIO · CO-FOUNDED BY SMARAK, DEEPTIMAN &amp; AKRITI</text>
+    <text x="46" y="96" fill="#F7F2E8" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="42" font-weight="800" letter-spacing="-1">ALGORYXZ</text>
+    <text x="48" y="132" fill="#D5DCE6" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="15.5">Website design, brand storefronts, celebration portals, and custom web applications.</text>
+    <text x="48" y="156" fill="#9AA8BC" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14">Built in Bhubaneswar with engineering rigor, editorial taste, and founder directness.</text>
+    <text x="48" y="190" fill="#B0C0D4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4">ALGORYXZ.COM · GITHUB.COM/ALGORYXZ</text>
 
     <!-- Right Precision Studio Monogram & Grid -->
     <g>
-      <circle cx="1030" cy="110" r="72" fill="none" stroke="#252A34" stroke-width="1"/>
-      <circle cx="1030" cy="110" r="52" fill="none" stroke="#A4AAB3" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 5"/>
+      <circle cx="1030" cy="110" r="72" fill="none" stroke="#222C3C" stroke-width="1"/>
+      <circle cx="1030" cy="110" r="52" fill="none" stroke="#E5C384" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="3 5"/>
       <g class="al-orbit">
-        <rect x="978" y="58" width="104" height="104" fill="none" stroke="#353C4A" stroke-width="1"/>
-        <circle cx="1030" cy="38" r="3.5" fill="#38D98A"/>
-        <circle cx="1030" cy="182" r="3" fill="#A4AAB3"/>
+        <rect x="978" y="58" width="104" height="104" fill="none" stroke="#2E3B4F" stroke-width="1"/>
+        <circle cx="1030" cy="38" r="3.5" fill="#E89B74"/>
+        <circle cx="1030" cy="182" r="3" fill="#E5C384"/>
       </g>
       <!-- Geometric A/X mark -->
-      <path d="M1008 136 L1030 82 L1052 136 M1016 118 H1044" fill="none" stroke="#F3F1EC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M1008 136 L1030 82 L1052 136 M1016 118 H1044" fill="none" stroke="#F7F2E8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
   </g>
 </svg>

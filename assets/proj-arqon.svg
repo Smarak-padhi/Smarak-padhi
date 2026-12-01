@@ -23,38 +23,38 @@
   ]]></style>
 
   <g clip-path="url(#aq-clip)">
-    <rect width="590" height="320" fill="#080A0D"/>
-    <rect x="0.5" y="0.5" width="589" height="319" rx="16" fill="none" stroke="#282D37"/>
+    <rect width="590" height="320" fill="#080C12"/>
+    <rect x="0.5" y="0.5" width="589" height="319" rx="16" fill="none" stroke="#222C3C"/>
 
     <!-- Top visual: 2D Sheet-Metal Nesting Geometry -->
     <g>
-      <rect x="28" y="24" width="534" height="134" rx="10" fill="#040507" stroke="#222731"/>
+      <rect x="28" y="24" width="534" height="134" rx="10" fill="#05080D" stroke="#1E2736"/>
       <!-- Sheet boundary -->
-      <rect x="48" y="40" width="320" height="102" fill="#11141B" stroke="#39404F" stroke-dasharray="4 3"/>
+      <rect x="48" y="40" width="320" height="102" fill="#0D1420" stroke="#37455B" stroke-dasharray="4 3"/>
       <!-- Nested polygons (Bottom-Left-Fill / Simulated Annealing motif) -->
-      <polygon points="56,48 142,48 142,84 96,84 96,134 56,134" fill="#A4AAB3" fill-opacity="0.18" stroke="#A4AAB3" stroke-width="1.4"/>
-      <polygon points="104,92 178,92 178,134 104,134" fill="#38D98A" fill-opacity="0.18" stroke="#38D98A" stroke-width="1.4"/>
+      <polygon points="56,48 142,48 142,84 96,84 96,134 56,134" fill="#9AA8BC" fill-opacity="0.18" stroke="#9AA8BC" stroke-width="1.4"/>
+      <polygon points="104,92 178,92 178,134 104,134" fill="#E89B74" fill-opacity="0.20" stroke="#E89B74" stroke-width="1.4"/>
       <g class="aq-part-a">
-        <polygon points="168,48 256,48 232,86 168,86" fill="#F3F1EC" fill-opacity="0.12" stroke="#F3F1EC" stroke-width="1.3"/>
+        <polygon points="168,48 256,48 232,86 168,86" fill="#F7F2E8" fill-opacity="0.12" stroke="#F7F2E8" stroke-width="1.3"/>
       </g>
       <g class="aq-part-b">
-        <polygon points="204,96 286,96 286,138 230,138 204,116" fill="#A4AAB3" fill-opacity="0.16" stroke="#A4AAB3" stroke-width="1.3"/>
+        <polygon points="204,96 286,96 286,138 230,138 204,116" fill="#E5C384" fill-opacity="0.16" stroke="#E5C384" stroke-width="1.3"/>
       </g>
-      <rect x="296" y="48" width="60" height="86" fill="none" stroke="#2C3340" stroke-dasharray="2 3"/>
+      <rect x="296" y="48" width="60" height="86" fill="none" stroke="#283548" stroke-dasharray="2 3"/>
 
       <!-- Engineering Telemetry -->
-      <text x="392" y="64" fill="#8A8F98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2">CAD / DXF NESTING</text>
-      <text x="392" y="88" fill="#F3F1EC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">BOTTOM-LEFT-FILL</text>
-      <text x="392" y="108" fill="#A4AAB3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">SIMULATED ANNEALING</text>
-      <rect x="392" y="120" width="144" height="20" rx="4" fill="#141B18" stroke="#38D98A" stroke-opacity="0.65"/>
-      <text x="464" y="134" text-anchor="middle" fill="#6BE8AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PRIVATE REPOSITORY</text>
+      <text x="392" y="64" fill="#8B99AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2">CAD / DXF NESTING</text>
+      <text x="392" y="88" fill="#F7F2E8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">BOTTOM-LEFT-FILL</text>
+      <text x="392" y="108" fill="#B0C0D4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">SIMULATED ANNEALING</text>
+      <rect x="392" y="120" width="144" height="20" rx="4" fill="#211612" stroke="#E89B74" stroke-opacity="0.72"/>
+      <text x="464" y="134" text-anchor="middle" fill="#F4BA9B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PRIVATE REPOSITORY</text>
     </g>
 
     <!-- Text Content -->
-    <text x="28" y="190" fill="#A4AAB3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6">TEAM ALGORYXZ · INDUSTRIAL CAD / OPTIMIZATION</text>
-    <text x="28" y="222" fill="#F3F1EC" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.6">ArqOn</text>
-    <text x="28" y="250" fill="#A0A5B1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13.5">Desktop 2D sheet-metal nesting app with DXF validation,</text>
-    <text x="28" y="270" fill="#A0A5B1" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13.5">part-in-part nesting, remnant analysis, and DXF export.</text>
-    <text x="28" y="298" fill="#7D8492" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">PYTHON · FASTAPI · ELECTRON · REACT · SHAPELY</text>
+    <text x="28" y="190" fill="#E89B74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6">TEAM ALGORYXZ · INDUSTRIAL CAD / OPTIMIZATION</text>
+    <text x="28" y="222" fill="#F7F2E8" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.6">ArqOn</text>
+    <text x="28" y="250" fill="#A8B5C7" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13.5">Desktop 2D sheet-metal nesting app with DXF validation,</text>
+    <text x="28" y="270" fill="#A8B5C7" font-family="Inter, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13.5">part-in-part nesting, remnant analysis, and DXF export.</text>
+    <text x="28" y="298" fill="#8B99AE" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">PYTHON · FASTAPI · ELECTRON · REACT · SHAPELY</text>
   </g>
 </svg>

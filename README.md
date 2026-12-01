@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-cinematic.gif?v=1" alt="Smarak Padhi — B.Tech Computer Science and Engineering (Data Science) | Software, Data, Intelligent Systems" width="100%" />
+  <img src="./assets/hero-fluid.gif?v=1" alt="Smarak Padhi — B.Tech Computer Science and Engineering (Data Science) | Software, Data, Intelligent Systems" width="100%" />
 </div>
 
 <p align="center">
@@ -9,7 +9,7 @@
 </p>
 
 <div align="center">
-  <img src="./assets/signal-strip.svg?v=1" alt="Core focus: Local-First Software, Data and ML Systems, Web Craft at Algoryxz" width="100%" />
+  <img src="./assets/signal-strip.svg?v=2" alt="Core focus: Local-First Software, Data and ML Systems, Web Craft at Algoryxz" width="100%" />
 </div>
 
 ---
@@ -26,7 +26,7 @@ I am a **B.Tech Computer Science and Engineering** student specializing in **Dat
 
 <div align="center">
   <a href="https://github.com/Smarak-padhi/PORTOLAN">
-    <img src="./assets/proj-portolan.svg?v=1" alt="PORTOLAN — Local-first desktop workspace for learning and personal knowledge" width="100%" />
+    <img src="./assets/proj-portolan.svg?v=2" alt="PORTOLAN — Local-first desktop workspace for learning and personal knowledge" width="100%" />
   </a>
 </div>
 
@@ -40,7 +40,7 @@ I am a **B.Tech Computer Science and Engineering** student specializing in **Dat
 ### II. DocuReady &nbsp;/&nbsp; III. ArqOn
 
 <p align="center">
-  <a href="https://github.com/Algoryxz/DocuReady"><img src="./assets/proj-docuready.svg?v=1" alt="DocuReady — Statutory document-readiness assistant built under Algoryxz" width="49%" /></a><img src="./assets/proj-arqon.svg?v=1" alt="ArqOn — Industrial 2D sheet-metal nesting and optimization (Private Repository, Team Algoryxz)" width="49%" />
+  <a href="https://github.com/Algoryxz/DocuReady"><img src="./assets/proj-docuready.svg?v=2" alt="DocuReady — Statutory document-readiness assistant built under Algoryxz" width="49%" /></a><img src="./assets/proj-arqon.svg?v=2" alt="ArqOn — Industrial 2D sheet-metal nesting and optimization (Private Repository, Team Algoryxz)" width="49%" />
 </p>
 
 <p align="center">
@@ -53,7 +53,7 @@ I am a **B.Tech Computer Science and Engineering** student specializing in **Dat
 ### IV. O-Travelz &nbsp;/&nbsp; V. Ember &amp; Root
 
 <p align="center">
-  <a href="https://github.com/Algoryxz/O-Travelz"><img src="./assets/proj-otravelz.svg?v=1" alt="O-Travelz — Intelligent travel platform and cultural atlas for Odisha" width="49%" /></a><a href="https://github.com/Algoryxz/ember-and-root"><img src="./assets/proj-ember-root.svg?v=1" alt="Ember and Root — Life-RPG progression system" width="49%" /></a>
+  <a href="https://github.com/Algoryxz/O-Travelz"><img src="./assets/proj-otravelz.svg?v=2" alt="O-Travelz — Intelligent travel platform and cultural atlas for Odisha" width="49%" /></a><a href="https://github.com/Algoryxz/ember-and-root"><img src="./assets/proj-ember-root.svg?v=2" alt="Ember and Root — Life-RPG progression system" width="49%" /></a>
 </p>
 
 <p align="center">
@@ -67,7 +67,7 @@ I am a **B.Tech Computer Science and Engineering** student specializing in **Dat
 
 <div align="center">
   <a href="https://algoryxz.com">
-    <img src="./assets/algoryxz-studio.svg?v=1" alt="Algoryxz — Website design and development studio co-founded by Smarak, Deeptiman, and Akriti" width="100%" />
+    <img src="./assets/algoryxz-studio.svg?v=2" alt="Algoryxz — Website design and development studio co-founded by Smarak, Deeptiman, and Akriti" width="100%" />
   </a>
 </div>
 
@@ -100,5 +100,5 @@ Experiments, coursework, and earlier explorations that sit alongside the main po
 ---
 
 <div align="center">
-  <img src="./assets/colophon-horizon.svg?v=1" alt="Curious by default. Building by choice. — Smarak Padhi" width="100%" />
+  <img src="./assets/colophon-horizon.svg?v=2" alt="Curious by default. Building by choice. — Smarak Padhi" width="100%" />
 </div>

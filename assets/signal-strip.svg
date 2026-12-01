@@ -3,9 +3,9 @@
   <desc id="sig-desc">A minimalist telemetry strip highlighting Local-First Software, Data and ML Systems, and Web Craft at Algoryxz.</desc>
   <defs>
     <linearGradient id="sig-pulse" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38D98A" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#38D98A" stop-opacity="1"/>
-      <stop offset="1" stop-color="#A4AAB3" stop-opacity="0"/>
+      <stop offset="0" stop-color="#E5C384" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#E89B74" stop-opacity="1"/>
+      <stop offset="1" stop-color="#B0C0D4" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="sig-clip">
       <rect width="1200" height="52" rx="10"/>
@@ -19,22 +19,22 @@
     }
   ]]></style>
   <g clip-path="url(#sig-clip)">
-    <rect width="1200" height="52" fill="#050607"/>
-    <rect x="0.5" y="0.5" width="1199" height="51" rx="10" fill="none" stroke="#252932"/>
-    <line x1="24" y1="45" x2="1176" y2="45" stroke="#1E222A" stroke-width="1.5"/>
+    <rect width="1200" height="52" fill="#070B12"/>
+    <rect x="0.5" y="0.5" width="1199" height="51" rx="10" fill="none" stroke="#222C3C"/>
+    <line x1="24" y1="45" x2="1176" y2="45" stroke="#182232" stroke-width="1.5"/>
     <rect x="0" y="44" width="160" height="2" fill="url(#sig-pulse)" class="sig-travel"/>
 
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#C7CBD4">
-      <circle cx="34" cy="24" r="3" fill="#38D98A"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#D5DCE6">
+      <circle cx="34" cy="24" r="3" fill="#E5C384"/>
       <text x="48" y="28">LOCAL-FIRST SOFTWARE</text>
 
-      <circle cx="300" cy="24" r="3" fill="#A4AAB3"/>
+      <circle cx="300" cy="24" r="3" fill="#7CA8D6"/>
       <text x="314" y="28">DATA &amp; ML SYSTEMS</text>
 
-      <circle cx="546" cy="24" r="3" fill="#38D98A"/>
+      <circle cx="546" cy="24" r="3" fill="#E89B74"/>
       <text x="560" y="28">WEB CRAFT · ALGORYXZ</text>
 
-      <text x="1168" y="28" text-anchor="end" fill="#7B818E">PYTHON · TYPESCRIPT · ELECTRON · SQLITE</text>
+      <text x="1168" y="28" text-anchor="end" fill="#8B99AE">PYTHON · TYPESCRIPT · ELECTRON · SQLITE</text>
     </g>
   </g>
 </svg>
