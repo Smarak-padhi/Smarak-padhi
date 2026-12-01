@@ -1,112 +1,104 @@
 <div align="center">
-  <img src="./profile-header.svg" alt="Smarak Padhi — Data, Software, Intelligent Systems" width="100%" />
-  <p>
-    <a href="https://github.com/Smarak-padhi">GitHub</a> ·
-    <a href="https://github.com/Algoryxz">Algoryxz</a> ·
-    <a href="https://algoryxz.com">Algoryxz website</a>
-  </p>
-  <p><strong>IT student · Software builder · Growing Algoryxz</strong></p>
-  <p>I build software across desktop, web, data, and AI — and I'm growing Algoryxz, a brand focused on designing and building websites.</p>
+  <img src="./assets/hero-cinematic.gif?v=1" alt="Smarak Padhi — B.Tech Computer Science and Engineering (Data Science) | Software, Data, Intelligent Systems" width="100%" />
 </div>
 
-<div align="center">
-  <img src="./profile-ticker.svg" alt="Currently building, engineering, and exploring" width="100%" />
-</div>
-
----
-
-## About
-
-I'm an Information Technology student interested in **software engineering, data science, machine learning, and building useful products**. I like taking ideas from rough concepts to working systems: understanding the problem, designing the pieces, implementing them, and testing the details.
-
-- Building products across **Python, TypeScript, web applications, desktop software, APIs, and databases**.
-- Growing **[Algoryxz](https://algoryxz.com)** — a website design and development brand for businesses, creators, and meaningful personal projects.
-- Exploring **data science and machine learning** while strengthening the foundations behind them.
-- I learn by building, experimenting, and improving things beyond the first working version.
-
-## Main projects
-
-The projects below are the centre of my portfolio. Where a project is collaborative, the team context is called out.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Smarak-padhi/PORTOLAN">PORTOLAN</a></h3>
-      <p><strong>A local-first desktop workspace for learning and personal knowledge.</strong></p>
-      <p>Brings together course workspaces, assignment breakdowns, an in-place searchable library, source-grounded Socratic learning sessions, topic discovery, and a cartographic knowledge map. Designed around local data ownership and offline resilience.</p>
-      <p><sub>Electron · React · TypeScript · SQLite · Ollama</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Algoryxz/DocuReady">DocuReady</a></h3>
-      <p><strong>A document-readiness assistant built under Algoryxz.</strong></p>
-      <p>Helps applicants review scholarship and welfare application packets before submission through local document processing, OCR, cross-document consistency checks, and findings linked to visual evidence in source PDFs.</p>
-      <p><sub>Algoryxz project · Python · Electron · React · OCR · PDF.js</sub></p>
-      <p><a href="https://docu-ready-steel.vercel.app/#workflow">Product overview</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Algoryxz/ARQON">ArqOn</a></h3>
-      <p><strong>2D industrial sheet-metal nesting and optimization.</strong></p>
-      <p>A desktop engineering application combining CAD/DXF geometry validation, Bottom-Left-Fill, Simulated Annealing, part-in-part nesting, remnant analysis, and DXF export.</p>
-      <p><sub>Team ALGORYXZ · Python · FastAPI · Electron · React · Shapely</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Algoryxz/O-Travelz">O-TRAVELZ</a></h3>
-      <p><strong>An intelligent travel platform for Odisha.</strong></p>
-      <p>Combines destination discovery, itinerary planning, Mo Bus / Ama Bus transit routing, weather context, and a grounded AI copilot to make exploring Odisha easier.</p>
-      <p><sub>Team project · Core integration · Python · FastAPI · React · TypeScript</sub></p>
-      <p><a href="https://algoryxz.github.io/O-Travelz/">Open web app</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Algoryxz/ember-and-root">Ember &amp; Root</a></h3>
-      <p><strong>A life-RPG where real actions shape long-term progression.</strong></p>
-      <p>Turns real-world quests into a persistent progression system with a daily Ember, a growing Root, specializations, trials, and meaningful milestones.</p>
-      <p><sub>Team project · Backend / architecture / integration · Next.js · Supabase</sub></p>
-      <p><a href="https://ember-and-root.vercel.app">Open application</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://algoryxz.com">Algoryxz</a></h3>
-      <p><strong>A website design and development brand I'm building.</strong></p>
-      <p>Creating thoughtful digital experiences for businesses, brands, creators, and celebrations — from polished websites and storefronts to custom web applications and booking experiences.</p>
-      <p><sub>Co-building the brand · Engineering · Architecture · Delivery</sub></p>
-      <p><a href="https://algoryxz.com">Explore Algoryxz</a></p>
-    </td>
-  </tr>
-</table>
-
-## Other builds & learning
-
-Not everything needs to be a flagship project. These repositories capture experiments, coursework, creative builds, and the skills I'm developing along the way.
-
-- **[MORROW](https://github.com/Smarak-padhi/MORROW)** — an original interactive storybook with illustrated chapters, playable inventions, persistent progress, and procedural sound.
-- **[StudyWise](https://github.com/Smarak-padhi/Study-wise)** — an academic planner exploring rule-based, local, and cloud AI modes.
-- **[NEST-CRAFT](https://github.com/Smarak-padhi/NEST-CRAFT)** — a Streamlit prototype for irregular sheet-metal nesting and optimization.
-- **[Gravitas](https://github.com/Smarak-padhi/Gravitas)** — research and architecture for evidence-driven, local-first multi-agent orchestration.
-- **[Student Performance Analysis](https://github.com/Smarak-padhi/Student-Analysis-performance)** — Python, pandas, MySQL, statistics, and visual reporting.
-- **[NYC Schools SAT Analysis](https://github.com/Smarak-padhi/nyc_schools_sat_analysis)** — exploratory data analysis with pandas and Jupyter.
-- **[DataCamp Practice](https://github.com/Smarak-padhi/datacamp-practice)** · **[DSW notebooks](https://github.com/Smarak-padhi/DSW)** — Python, NumPy, pandas, statistics, and data-science exercises.
-- **[More repositories](https://github.com/Smarak-padhi?tab=repositories)** — smaller web experiments, practice code, and early creative coding projects.
-
-## Toolbox
+<p align="center">
+  <a href="https://github.com/Smarak-padhi">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Algoryxz">Algoryxz Studio</a> &nbsp;·&nbsp;
+  <a href="https://algoryxz.com">algoryxz.com</a>
+</p>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,nextjs,astro,fastapi,flask,electron,mysql,postgres,sqlite,git,github,docker" alt="Technologies" />
-</div>
-
-## GitHub activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Smarak-padhi&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Smarak-padhi&layout=compact&hide_border=true&theme=tokyonight" alt="Most-used languages" />
+  <img src="./assets/signal-strip.svg?v=1" alt="Core focus: Local-First Software, Data and ML Systems, Web Craft at Algoryxz" width="100%" />
 </div>
 
 ---
 
+## Focus
+
+I am a **B.Tech Computer Science and Engineering** student specializing in **Data Science**, based in Bhubaneswar. My work sits at the intersection of **software engineering, data systems, machine learning, and intelligent architecture**—taking ideas from first-principles design into local-first desktop tools, analytical pipelines, and crafted web software.
+
+---
+
+## Selected Chapters
+
+### I. PORTOLAN — Personal · Local-First Desktop
+
 <div align="center">
-  <strong>Curious by default. Building by choice.</strong>
-  <br/>
-  <sub>More experiments, iterations, and unfinished ideas live in the repositories.</sub>
+  <a href="https://github.com/Smarak-padhi/PORTOLAN">
+    <img src="./assets/proj-portolan.svg?v=1" alt="PORTOLAN — Local-first desktop workspace for learning and personal knowledge" width="100%" />
+  </a>
+</div>
+
+<p align="center">
+  <a href="https://github.com/Smarak-padhi/PORTOLAN">Source repository</a> &nbsp;·&nbsp;
+  <sub>Course workspaces · Embedded PDF reader · Source-grounded Socratic sessions · Cartographic knowledge map</sub>
+</p>
+
+<br />
+
+### II. DocuReady &nbsp;/&nbsp; III. ArqOn
+
+<p align="center">
+  <a href="https://github.com/Algoryxz/DocuReady"><img src="./assets/proj-docuready.svg?v=1" alt="DocuReady — Statutory document-readiness assistant built under Algoryxz" width="49%" /></a><img src="./assets/proj-arqon.svg?v=1" alt="ArqOn — Industrial 2D sheet-metal nesting and optimization (Private Repository, Team Algoryxz)" width="49%" />
+</p>
+
+<p align="center">
+  <strong>DocuReady</strong> (<a href="https://github.com/Algoryxz/DocuReady">Repo</a> · <a href="https://docu-ready-steel.vercel.app/">Live Showcase</a>) &nbsp;&nbsp;|&nbsp;&nbsp;
+  <strong>ArqOn</strong> (<code>Private Repository · Team ALGORYXZ</code> — CAD/DXF nesting &amp; simulated annealing)
+</p>
+
+<br />
+
+### IV. O-Travelz &nbsp;/&nbsp; V. Ember &amp; Root
+
+<p align="center">
+  <a href="https://github.com/Algoryxz/O-Travelz"><img src="./assets/proj-otravelz.svg?v=1" alt="O-Travelz — Intelligent travel platform and cultural atlas for Odisha" width="49%" /></a><a href="https://github.com/Algoryxz/ember-and-root"><img src="./assets/proj-ember-root.svg?v=1" alt="Ember and Root — Life-RPG progression system" width="49%" /></a>
+</p>
+
+<p align="center">
+  <strong>O-Travelz</strong> (<a href="https://github.com/Algoryxz/O-Travelz">Repo</a> · <a href="https://algoryxz.github.io/O-Travelz/">Open Web App</a> · Team project, core integration) &nbsp;&nbsp;|&nbsp;&nbsp;
+  <strong>Ember &amp; Root</strong> (<a href="https://github.com/Algoryxz/ember-and-root">Repo</a> · <a href="https://ember-and-root.vercel.app">Open App</a> · Team project, backend &amp; architecture)
+</p>
+
+---
+
+## VI. Algoryxz — Independent Digital Studio
+
+<div align="center">
+  <a href="https://algoryxz.com">
+    <img src="./assets/algoryxz-studio.svg?v=1" alt="Algoryxz — Website design and development studio co-founded by Smarak, Deeptiman, and Akriti" width="100%" />
+  </a>
+</div>
+
+Co-founded by **Smarak, Deeptiman, and Akriti** in Bhubaneswar, **[Algoryxz](https://algoryxz.com)** is our website design and development studio delivering editorial websites, brand storefronts, celebration portals, and custom web systems. Explore the studio catalog and public concepts at **[github.com/Algoryxz](https://github.com/Algoryxz)**.
+
+---
+
+## Systems &amp; Disciplines
+
+| Domain | Core Stack &amp; Tooling |
+| :--- | :--- |
+| **Desktop &amp; Local-First** | `Electron` · `TypeScript` · `React` · `SQLite` · `Ollama` |
+| **Data, OCR &amp; ML** | `Python` · `NumPy` · `pandas` · `PyMuPDF` · `Tesseract` · `Shapely` |
+| **Web &amp; Backend** | `Next.js` · `Astro` · `FastAPI` · `PostgreSQL` · `Supabase` · `Tailwind CSS` |
+
+---
+
+## Archive &amp; Learning Lab
+
+Experiments, coursework, and earlier explorations that sit alongside the main portfolio:
+
+- **[MORROW](https://github.com/Smarak-padhi/MORROW)** — Interactive storybook with illustrated chapters, playable inventions, persistent progress, and procedural sound.
+- **[Gravitas](https://github.com/Smarak-padhi/Gravitas)** — Research and architecture for evidence-driven, local-first multi-agent orchestration.
+- **[StudyWise](https://github.com/Smarak-padhi/Study-wise)** — Academic planner exploring rule-based, local, and cloud AI modes.
+- **[NEST-CRAFT](https://github.com/Smarak-padhi/NEST-CRAFT)** — Streamlit prototype for irregular sheet-metal nesting and optimization.
+- **[Student Performance Analysis](https://github.com/Smarak-padhi/Student-Analysis-performance)** &amp; **[NYC Schools SAT Analysis](https://github.com/Smarak-padhi/nyc_schools_sat_analysis)** — Exploratory data analysis, Python, pandas, MySQL, and visual reporting.
+- **[DataCamp Practice](https://github.com/Smarak-padhi/datacamp-practice)** &amp; **[DSW Notebooks](https://github.com/Smarak-padhi/DSW)** — Data science, statistics, and Python exercises.
+- **[All Public Repositories](https://github.com/Smarak-padhi?tab=repositories)** — Additional web experiments and foundational builds.
+
+---
+
+<div align="center">
+  <img src="./assets/colophon-horizon.svg?v=1" alt="Curious by default. Building by choice. — Smarak Padhi" width="100%" />
 </div>
